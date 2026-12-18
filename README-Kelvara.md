@@ -23,7 +23,7 @@ Every document ends up with three labels, summarised in the table below.
 
 ## Planned architecture (v0.1)
 
-![alt text](image-1.png)
+https://github.com/obinna-Muonanu/Role-Based-Access-Control-RAG-for-Kelvara-Energy-Systems/blob/main/Kelvara%20Architecture%20(In%20progress...).png
 
 This is the first version of the design, and I expect it to properly update as the build goes on. 
 
